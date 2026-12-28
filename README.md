@@ -8,7 +8,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lucky 777 — Brass Lever Slots</title>
   <meta name="description" content="Pull the brass lever, spin the curved vintage reels, and trigger a full-screen shower of gold coins when you hit 777." />
-  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <script/web/dev/tailwindcss.min.js"></script>
   <style>
     * { box-sizing: border-box; }
     body {
